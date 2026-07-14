@@ -1,0 +1,8 @@
+# Core app — enough to run locally with the SQLite backend.
+streamlit>=1.49
+pandas>=2.0
+
+# Only needed for the always-on Google Sheets backend (Streamlit Community Cloud deploy).
+# Harmless to install locally; the app runs on SQLite until secrets are present.
+gspread>=6.0
+google-auth>=2.30

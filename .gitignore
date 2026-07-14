@@ -1,0 +1,15 @@
+# local Results wall + uploads — never commit attendee data or the DB
+data/results.db
+uploads/
+
+# real secrets (the .example template is fine to commit)
+.streamlit/secrets.toml
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# personal prep / presenter notes — not part of the app, keep out of the public repo
+CURSOR_DEMO_SCRIPT.md
+CHALLENGE_HANDOUT.md
